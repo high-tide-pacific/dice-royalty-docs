@@ -1,8 +1,8 @@
-# Lord of Dice Documentation
+# Dice Royalty Documentation
 
-Official documentation site for **Lord of Dice**, a mobile game by **High Tide Pacific**.
+Official documentation site for **Dice Royalty**, a mobile game by **High Tide Pacific**.
 
-**Live site:** https://high-tide-pacific.github.io/lord-of-dice-docs/
+**Live site:** https://high-tide-pacific.github.io/dice-royalty-docs/
 
 ## GitHub Pages Configuration
 
@@ -42,13 +42,13 @@ The `.nojekyll` file is present so GitHub serves files as-is without Jekyll proc
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>PAGE TITLE - Lord of Dice</title>
+  <title>PAGE TITLE - Dice Royalty</title>
   <meta name="description" content="PAGE DESCRIPTION">
   <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
   <header class="site-header">
-    <h1><a href="../">Lord of Dice</a></h1>
+    <h1><a href="../">Dice Royalty</a></h1>
   </header>
   <nav class="site-nav">
     <ul>
