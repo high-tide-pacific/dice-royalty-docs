@@ -1,8 +1,10 @@
-# Dice Royalty Documentation
+# High Tide Pacific
 
-Official documentation site for **Dice Royalty**, a mobile game by **High Tide Pacific**.
+GitHub Pages site for **High Tide Pacific LLC**.
 
-**Live site:** https://high-tide-pacific.github.io/dice-royalty-docs/
+**Live site:** https://high-tide-pacific.github.io/
+
+Dice Royalty documentation lives at https://high-tide-pacific.github.io/dice-royalty-docs/
 
 ## GitHub Pages Configuration
 
@@ -14,25 +16,28 @@ This site is served by GitHub Pages from the `main` branch root directory.
 3. Choose branch **main** and folder **/ (root)**
 4. Click **Save**
 
-The `.nojekyll` file is present so GitHub serves files as-is without Jekyll processing.
+The `.nojekyll` file is present so GitHub serves files as-is without Jekyll processing (including `app-ads.txt`).
 
 ## Site Structure
 
 ```
 /
-├── index.html           # Home page
-├── privacy/
-│   └── index.html       # Privacy Policy
-├── assets/
-│   └── style.css        # Shared stylesheet
-├── 404.html             # Custom 404 page
-├── .nojekyll            # Disable Jekyll
-└── README.md            # This file
+├── index.html                 # High Tide Pacific landing page
+├── app-ads.txt                # AdMob app-ads.txt
+├── .nojekyll                  # Disable Jekyll
+├── README.md                  # This file
+└── dice-royalty-docs/         # Dice Royalty documentation
+    ├── index.html             # Docs home
+    ├── privacy/
+    │   └── index.html         # Privacy Policy
+    ├── assets/
+    │   └── style.css          # Shared stylesheet
+    └── 404.html               # Docs 404 page
 ```
 
-## Adding a New Documentation Page
+## Adding a New Dice Royalty Documentation Page
 
-1. **Create a directory** for the new page (e.g., `support/`, `terms/`, `faq/`)
+1. **Create a directory** under `dice-royalty-docs/` (e.g., `support/`, `terms/`, `faq/`)
 
 2. **Create `index.html`** inside that directory using this template:
 
@@ -68,10 +73,10 @@ The `.nojekyll` file is present so GitHub serves files as-is without Jekyll proc
 </html>
 ```
 
-3. **Update the navigation** in all existing pages:
-   - `index.html`
-   - `privacy/index.html`
-   - `404.html`
+3. **Update the navigation** in all existing Dice Royalty pages:
+   - `dice-royalty-docs/index.html`
+   - `dice-royalty-docs/privacy/index.html`
+   - `dice-royalty-docs/404.html`
    - Any other existing pages
 
    Add a link in the `<nav class="site-nav">` section:
@@ -80,13 +85,13 @@ The `.nojekyll` file is present so GitHub serves files as-is without Jekyll proc
    ```
    (Use `../NEW-SLUG/` from subpages)
 
-4. **Add link on home page** in the `<ul class="doc-list">` section of `index.html`
+4. **Add link on the docs home page** in the `<ul class="doc-list">` section of `dice-royalty-docs/index.html`
 
 5. **Commit and push** to `main`
 
 ## Notes
 
-- All links are relative and work under the project-site base path
+- Dice Royalty doc links are relative and work under `/dice-royalty-docs/`
 - No build step required—edit HTML files directly
 - No JavaScript required to view the site
 - No external scripts, trackers, or cookies
